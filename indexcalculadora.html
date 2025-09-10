@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculadora">
+    <div class="display">
+      <input type="text" id="resultado" value="0" readonly>
+    </div>
+
+    <div class="teclas">
+   
+      <button onclick="borrarTodo()">AC</button>
+      <button onclick="borrarUno()">DEL</button>
+      <button onclick="agregar('%')">%</button>
+      <button onclick="agregar('/')">÷</button>
+         <button onclick="raizCuadrada()">√</button>
+      <button onclick="logaritmo()">log</button>
+
+
+  
+      <button onclick="agregar('7')">7</button>
+      <button onclick="agregar('8')">8</button>
+      <button onclick="agregar('9')">9</button>
+      <button onclick="agregar('*')">×</button> 
+
+   
+      <button onclick="agregar('4')">4</button>
+      <button onclick="agregar('5')">5</button>
+      <button onclick="agregar('6')">6</button>
+      <button onclick="agregar('-')">−</button>
+
+     
+      <button onclick="agregar('1')">1</button>
+      <button onclick="agregar('2')">2</button>
+      <button onclick="agregar('3')">3</button>
+      <button onclick="agregar('+')">+</button>
+      
+
+   
+      <button onclick="cambiarSigno()">±</button>
+      <button onclick="agregar('0')">0</button>
+      <button onclick="agregar('.')">.</button>
+      <button onclick="calcular()">=</button>
+    </div>
+  </div>
+  
+
+
+  
+    <!-- Conversor de divisas -->
+    <div class="divisas">
+      <h3>Conversor de Divisas</h3>
+      <input type="number" id="monto" placeholder="Monto">
+      <select id="origen">
+        <option value="USD">USD - Dólar</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="COP">COP - Peso Colombiano</option>
+      </select>
+      <select id="destino">
+        <option value="USD">USD - Dólar</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="COP">COP - Peso Colombiano</option>
+      </select>
+      <button onclick="convertirDivisa()">Convertir</button>
+      <p id="resultadoDivisa"></p>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+  

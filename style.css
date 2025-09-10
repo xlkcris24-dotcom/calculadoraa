@@ -1,0 +1,122 @@
+
+
+
+
+
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+   /* Fondo con gradiente animado */
+  background: linear-gradient(270deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+  background-size: 800% 800%;
+
+  animation: fondoAnimado 20s ease infinite;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Animación del gradiente */
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.calculadora {
+   width: 340px;
+  background: rgba(34, 34, 34, 0.9); /* semitransparente para ver el fondo */
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.8);
+  backdrop-filter: blur(6px); /* efecto vidrio */
+}
+
+.display {
+  margin-bottom: 12px;
+}
+
+.display input {
+  width: 100%;
+  height: 55px;
+  text-align: right;
+  font-size: 1.6rem;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #eee;
+}
+
+.teclas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.teclas-cientificas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.teclas button {
+  padding: 18px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.teclas button:hover {
+  background: #666;
+}
+
+.teclas button:active {
+  transform: scale(0.95);
+  background: #888;
+}
+
+/* Estilos para el conversor */
+.divisas {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
+
+.divisas h3 {
+  margin: 5px 0;
+}
+
+.divisas input, .divisas select, .divisas button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.divisas button {
+  background: #2575fc;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.divisas button:hover {
+  background: #1e3c72;
+}
